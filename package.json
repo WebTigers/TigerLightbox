@@ -1,0 +1,15 @@
+{
+  "name": "tiger-lightbox",
+  "version": "1.0.0",
+  "description": "A tiny, dependency-free lightbox & media viewer — images, video, PDFs, and embeds with gallery navigation, keyboard, touch-swipe, focus-trap, and CSS-variable theming.",
+  "main": "tiger-lightbox.js",
+  "style": "tiger-lightbox.css",
+  "files": ["tiger-lightbox.js", "tiger-lightbox.css", "LICENSE", "README.md"],
+  "keywords": ["lightbox", "gallery", "media", "viewer", "vanilla", "zero-dependency", "images", "video", "pdf"],
+  "license": "MIT",
+  "author": "WebTigers",
+  "repository": { "type": "git", "url": "https://github.com/WebTigers/TigerLightbox.git" },
+  "homepage": "https://github.com/WebTigers/TigerLightbox",
+  "dependencies": {},
+  "sideEffects": true
+}

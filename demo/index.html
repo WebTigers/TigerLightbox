@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TigerLightbox — demo</title>
+<link rel="stylesheet" href="../tiger-lightbox.css">
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .75rem; }
+  .grid a { display: block; border-radius: 8px; overflow: hidden; aspect-ratio: 1; }
+  .grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  h1 { margin-bottom: .25rem; }
+</style>
+</head>
+<body>
+  <h1>TigerLightbox</h1>
+  <p>Click a tile — arrow keys / swipe to navigate, <kbd>Esc</kbd> to close.</p>
+  <div class="grid">
+    <a href="https://picsum.photos/id/1015/1600/1000" data-tiger-lightbox="demo" data-caption="River bend">
+      <img src="https://picsum.photos/id/1015/300/300" alt="River bend"></a>
+    <a href="https://picsum.photos/id/1025/1600/1000" data-tiger-lightbox="demo" data-caption="Good boy">
+      <img src="https://picsum.photos/id/1025/300/300" alt="Good boy"></a>
+    <a href="https://picsum.photos/id/1039/1600/1000" data-tiger-lightbox="demo" data-caption="Falls">
+      <img src="https://picsum.photos/id/1039/300/300" alt="Falls"></a>
+    <a href="https://picsum.photos/id/1043/1600/1000" data-tiger-lightbox="demo" data-caption="City">
+      <img src="https://picsum.photos/id/1043/300/300" alt="City"></a>
+  </div>
+  <script src="../tiger-lightbox.js"></script>
+</body>
+</html>
