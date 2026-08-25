@@ -1,6 +1,6 @@
 {
   "name": "tiger-lightbox",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A tiny, dependency-free lightbox & media viewer — images, video, PDFs, and embeds with gallery navigation, keyboard, touch-swipe, focus-trap, and CSS-variable theming.",
   "main": "tiger-lightbox.js",
   "style": "tiger-lightbox.css",
